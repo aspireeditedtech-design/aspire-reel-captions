@@ -1,0 +1,40 @@
+{
+  "name": "aspire-reel-captions",
+  "version": "1.0.0",
+  "description": "Turn a script (plus optional background footage) into a 9:16 captioned reel with karaoke word highlighting, a hook title and a comment-keyword CTA card.",
+  "license": "MIT",
+  "author": "Md Irfan Raza",
+  "keywords": [
+    "remotion",
+    "captions",
+    "reels",
+    "shorts",
+    "video-editing",
+    "karaoke-captions",
+    "piper-tts",
+    "whisper"
+  ],
+  "engines": {
+    "node": "^20.19.0 || ^22.13.0 || >=24"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "render": "remotion render src/index.ts CaptionedReel out.mp4",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/captions": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/fonts": "4.0.549",
+    "@remotion/media": "4.0.549",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.549",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}

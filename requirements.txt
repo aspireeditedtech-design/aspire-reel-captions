@@ -1,0 +1,5 @@
+# Python side of the pipeline (Python 3.10+)
+piper-tts>=1.2
+auto-editor>=29
+faster-whisper>=1.0
+numpy
